@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/GITHUB-Hira--Zanith-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a> -->
 
-<a href="https://t.me/Hirazanith">
+<!-- <a href="https://t.me/Hirazanith">
   <img src="https://img.shields.io/badge/TELEGRAM-0088CC?style=for-the-badge&logo=telegram&logoColor=white" />
 </a>
 
@@ -32,5 +32,5 @@
 
 <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,react,flutter,dart,cs,dotnet,mysql,sqlserver,nodejs,python,git,github,postman&perline=9" />
 
-<br/><br/>
+<br/><br/> -->
 
