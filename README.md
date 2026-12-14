@@ -29,7 +29,7 @@
 
 <br/><br/>
 
-###Tech Stack
+### Tech Stack
 
 <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,react,nextjs,flutter,dart,cs,dotnet,mysql,nodejs,py,java,git,github,postman,vercel&perline=9" alt="Tech stack icons" />
 
