@@ -12,7 +12,7 @@
 
 <a href="https://github.com/Hira-Zanith">
   <img src="https://img.shields.io/badge/GITHUB-Hira--Zanith-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a> -->
+</a>
 
 <a href="https://t.me/Hirazanith">
   <img src="https://img.shields.io/badge/TELEGRAM-0088CC?style=for-the-badge&logo=telegram&logoColor=white" />
@@ -30,7 +30,7 @@
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,react,flutter,dart,cs,dotnet,mysql,sqlserver,nodejs,python,git,github,postman&perline=9" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,react,next,flutter,dart,cs,dotnet,mysql,nodejs,python,java,git,github,postman,vercel&perline=9" />
 
 <br/><br/> 
 
