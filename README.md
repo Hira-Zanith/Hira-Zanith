@@ -17,7 +17,7 @@
 <!-- <a href="https://youtube.com/@YOUR_CHANNEL">
   <img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
 </a> -->
-<a href="https://www.tiktok.com/@YOUR_TIKTOK">
+<a href="https://www.tiktok.com/@hira_zanith?">
   <img src="https://img.shields.io/badge/TIKTOK-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
 </a>
 <a href="https://www.facebook.com/SekPhanith11">
